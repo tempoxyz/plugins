@@ -37,8 +37,8 @@
       "repo": "tempoxyz/wallet-cli",
       "path": "SKILL.md",
       "ref": "release",
-      "commit": "62d30c963c373eb4ffb2fc2c4146b1bb828f94bf",
-      "digest": "sha256:30cb1f2bc8598f8914c4ee7717739e95b2b00e9d553a8730fd74390a7421a57c",
+      "commit": "cf5c1d7c95ecc908e787d97840d56a4cbcab6d8a",
+      "digest": "sha256:d56565b59717359513eb32c377e3229746d0f46568166dfca0a4da31d588c377",
       "dest": "plugins/wallet/skills/wallet"
     }
   ]
