@@ -66,7 +66,7 @@ curl -fsSL https://mercator.sh/install.sh | sh
 - Link keeps one approval policy per app: a Link CLI policy does not cover another client, such as
   a Mercator via Link connection signed in to Link, which has its own `policySetupUrl`. An `approval_policy_not_found` or
   "no approval policy is configured" response means that app has none; offer its policy page.
-- Pay from Link Balance first when the account has one (Link CLI: `--payment-method-id` with the
+- Pay from Link balance first when the account has one (Link CLI: `--payment-method-id` with the
   `BALANCE` method's ID); Link may refuse card-backed SPTs under $0.50. Mercator's managed Link
   payments pick Balance automatically.
 - After user approval, use the client's policy-based payment option for authorized purchases within
