@@ -27,8 +27,8 @@
       "repo": "tempoxyz/mercator",
       "path": "skills/mercator-setup",
       "ref": "main",
-      "commit": "bc502685a8de638f451d5800b7494a891c728598",
-      "digest": "sha256:152302db297631d06e16d42a62c31c69ee6ffb6c433d01d0b352a2dce5f48c86",
+      "commit": "3edaa2e32bc7b1cd52b0348f77f76acdb11e2dd3",
+      "digest": "sha256:f6d9905b52c57b851fe1657a692c7c8f11b1cdf75462ac3d8609420794d8ac6f",
       "dest": "plugins/mercator/skills/mercator-setup"
     },
     {

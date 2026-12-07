@@ -12,7 +12,7 @@ paid job or a local payment wallet.
 ## Connect or repair
 
 - **Diet Mercator (`https://mercator.sh/diet/mcp`) is retired.** Replace that connection with
-  Mercator via Link over its REST API, following `https://mercator.link/skill.md`; don't add
+  Mercator over its REST API, following `https://mercator.link/skill.md`; don't add
   mercator.link as an MCP server.
   Do not use the main wallet installer or request Tempo keys for it. Ordinary card-checkout support
   alone does not establish SPT support; complete the Balance-policy steps below before calling
@@ -64,14 +64,14 @@ curl -fsSL https://mercator.sh/install.sh | sh
   be verified, guide the user to review the policy page. Do not invent public-key/client pairs,
   enable authority for the user, or fall back to a card when Balance was requested.
 - Link keeps one approval policy per app: a Link CLI policy does not cover another client, such as
-  a Mercator via Link connection signed in to Link, which has its own `policySetupUrl`. An `approval_policy_not_found` or
+  a Mercator connection signed in to Link, which has its own `policySetupUrl`. An `approval_policy_not_found` or
   "no approval policy is configured" response means that app has none; offer its policy page.
 - Pay from Link balance first when the account has one (Link CLI: `--payment-method-id` with the
   `BALANCE` method's ID); Link may refuse card-backed SPTs under $0.50. Mercator's managed Link
   payments pick Balance automatically.
 - After user approval, use the client's policy-based payment option for authorized purchases within
   both the policy and task budget. Link CLI can't use approval policies today, so Link asks the
-  user about every Link CLI payment; a Mercator via Link connection uses its own policy. Setup alone does
+  user about every Link CLI payment; a Mercator connection uses its own policy. Setup alone does
   not authorize a paid acceptance test. Keep credentials for later requests and refresh normally;
   cancellation stops without a purchase or repeated login attempts.
 - If an embedded browser cannot use the user's passkey, use **Continue in another browser** on
