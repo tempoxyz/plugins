@@ -7,8 +7,8 @@
       "repo": "tempoxyz/docs",
       "path": "public/SKILL.md",
       "ref": "main",
-      "commit": "b5d7e7b11bf38515534122feb62b56e532dfe666",
-      "digest": "sha256:b0ad1011b515d3617994004be479db3ba2e349b9a7cacf4cb2f28bdefe682713",
+      "commit": "93db17695ab6df8ef15e401fdf6c3c7008c96b03",
+      "digest": "sha256:b5770451ef61e185385f413e9d88b4284abaa369103304d3bdd3e4511df92650",
       "dest": "plugins/docs/skills/docs"
     },
     {
