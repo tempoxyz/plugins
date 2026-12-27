@@ -76,7 +76,7 @@ export const plugins: readonly PluginDefinition[] = [
   },
   {
     name: 'wallet',
-    version: '0.1.5',
+    version: '0.1.6',
     description: 'Set up Tempo Wallet and make explicitly approved paid API requests.',
     displayName: 'Tempo Wallet',
     homepage: 'https://tempo.com/developers/docs/wallet/recipes#let-an-agent-pay-for-services',
